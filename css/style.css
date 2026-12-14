@@ -64,7 +64,7 @@ a:hover { color: var(--text); }
 .check-list li { font-weight: 600; position: relative; padding-right: 28px; }
 .check-list li::before, .v-list li::before, .x-list li::before { content: "\f00c"; font-family: "Font Awesome 7 Free"; font-weight: 900; position: absolute; right: 0; top: 0.15em; color: var(--accent); }
 .hero-photo { position: relative; }
-.hero-photo img { width: 100%; height: 580px; object-fit: cover; object-position: 30% 60%; border-radius: 28px; border: 1px solid var(--line); display: block; }
+.hero-photo img { width: 100%; height: 580px; object-fit: cover; object-position: 50% 20%; border-radius: 28px; border: 1px solid var(--line); display: block; }
 .hero-card { position: absolute; bottom: 20px; right: 20px; left: 20px; background: rgba(11, 11, 12, .88); border: 1px solid var(--line); border-radius: 18px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; backdrop-filter: blur(6px); }
 .hero-check { width: 38px; height: 38px; border-radius: 999px; background: var(--accent); color: var(--bg); display: flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0; }
 
