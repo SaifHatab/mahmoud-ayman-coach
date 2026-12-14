@@ -5,9 +5,9 @@
   // ---- WhatsApp: number kept here only, not shown on the page ----
   const WA_NUMBER = '201090867342';
   const WA_TEXT = 'السلام عليكم كوتش محمود، عايز أعرف تفاصيل الباقات';
-  const waLink = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(WA_TEXT);
+  // data-wa="custom message" uses that message; empty data-wa uses WA_TEXT
   document.querySelectorAll('[data-wa]').forEach(function (a) {
-    a.href = waLink;
+    a.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(a.dataset.wa || WA_TEXT);
     a.target = '_blank';
     a.rel = 'noopener';
   });
